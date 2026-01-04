@@ -1,47 +1,38 @@
-Student Management System
+# Student Management System
 
-A full-stack Student Management System built to manage student records efficiently.
-The system allows users to add, view, update, and delete student details through a user-friendly interface.
+A full-stack **Student Management System** built to manage student records efficiently.  
+The system allows users to **add, view, update, and delete student details** through a user-friendly interface.
 
-This project is developed as part of academic learning and to demonstrate full-stack web development skills.
+This project is developed as part of **academic learning** and to demonstrate **full-stack web development skills**.
 
-🚀 Features
+---
 
-➕ Add new student details
+## Features
 
-👀 View all students
+- Add new student details  
+- View all students  
+- Edit existing student information  
+- Delete student records  
+- REST API integration  
+- Separate frontend and backend structure  
 
-✏️ Edit existing student information
+---
 
-🗑️ Delete student records
+## 🛠️ Tech Stack
 
-🌐 REST API integration
+### Frontend
+- React.js  
+- HTML5  
+- CSS3  
+- JavaScript  
 
-📦 Separate frontend and backend structure
+### Backend
+- Node.js  
+- Express.js  
 
-🛠️ Tech Stack
-Frontend
+### Database
+- MySQL  
 
-React.js
-
-HTML5
-
-CSS3
-
-JavaScript
-
-Backend
-
-Node.js
-
-Express.js
-
-Database
-
-MySQL
-
-Tools
-
-Git & GitHub
-
-VS Code
+### Tools
+- Git & GitHub  
+- VS Code  
